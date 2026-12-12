@@ -1,0 +1,20 @@
+{
+  "name": "faster_whisper",
+  "package": "faster-whisper",
+  "version": "1.0.0",
+  "title": "مكتبة faster_whisper للغة APL",
+  "description": "مكتبة faster_whisper للغة APL. كلمات عربية للغة APL تلف حزمة faster_whisper.",
+  "entry": "faster_whisper_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "faster-whisper"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "faster_whisper"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-faster_whisper"
+}
